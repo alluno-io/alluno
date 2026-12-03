@@ -1,4 +1,4 @@
-![Alluno](.github/social-preview.png)
+![Alluno](.github/social-preview.jpg)
 
 <p align="center">
   Hardware-accelerated remote desktop built with Rust.
@@ -34,7 +34,12 @@ No port forwarding. No complicated setup. Just install on host and connect from 
 
 
 
-https://github.com/user-attachments/assets/9fe86778-6206-41dc-aeef-182d90f7b325
+https://github.com/user-attachments/assets/02ca6be6-1de7-459b-80f2-d2b333d756a7
+
+
+
+
+
 
 
 
@@ -43,7 +48,12 @@ https://github.com/user-attachments/assets/9fe86778-6206-41dc-aeef-182d90f7b325
 
 
 
-https://github.com/user-attachments/assets/3004e1d5-0cb9-43be-ab45-421d43a34a9d
+https://github.com/user-attachments/assets/3f76c12d-6eae-42ec-81ee-fd2eefe3ec9e
+
+
+
+
+
 
 
 
@@ -52,7 +62,10 @@ https://github.com/user-attachments/assets/3004e1d5-0cb9-43be-ab45-421d43a34a9d
 
 
 
-https://github.com/user-attachments/assets/c22e58f5-1199-4c45-8664-ff5c0896ea96
+https://github.com/user-attachments/assets/68005f94-1c25-476f-975b-615cf0393da7
+
+
+
 
 
 
@@ -62,7 +75,11 @@ https://github.com/user-attachments/assets/c22e58f5-1199-4c45-8664-ff5c0896ea96
 
 
 
-https://github.com/user-attachments/assets/dc15c531-2dbc-4bae-8345-6da8cfaacd30
+https://github.com/user-attachments/assets/9b9fbb76-e59f-4057-a292-0c4f95b6e2a5
+
+
+
+
 
 
 ### Handheld Gaming
@@ -70,7 +87,12 @@ https://github.com/user-attachments/assets/dc15c531-2dbc-4bae-8345-6da8cfaacd30
 
 
 
-https://github.com/user-attachments/assets/37e9466f-fba8-415c-8b6e-abe3c7720741
+https://github.com/user-attachments/assets/559c48ce-65d9-4e56-9fdb-6ad1922d9274
+
+
+
+
+
 
 
 
@@ -79,16 +101,21 @@ https://github.com/user-attachments/assets/37e9466f-fba8-415c-8b6e-abe3c7720741
 
 
 
-https://github.com/user-attachments/assets/543d22fd-0389-4c21-b46c-bf22030896c4
+https://github.com/user-attachments/assets/cb8914b0-2d48-44fb-94a8-06eedab97570
+
+
 
 
 
 ### Couch Gaming
-> Invite friends and enjoy trash talking on a couch competitive games.
+> Invite friends and enjoy games together from the couch.
 
 
 
-https://github.com/user-attachments/assets/5adb55a1-615a-4cc9-b7cf-768178dfb2de
+https://github.com/user-attachments/assets/716f9a08-2ebb-4dd1-8d91-c93b190db0c9
+
+
+
 
 
 
@@ -112,9 +139,9 @@ https://github.com/user-attachments/assets/5adb55a1-615a-4cc9-b7cf-768178dfb2de
 
 | Platform | Capture | Hardware Encoding | Input |
 |----------|---------|-------------------|-------|
-| **Windows** | Windows Graphics Capture | NVENC, Quick Sync, AMF | Keyboard, Mouse, Gamepad |
-| **Linux** | KMS/DRM + DMA-BUF (Wayland/X11) | VAAPI, NVENC | Keyboard, Mouse, Gamepad |
-| **macOS** | ScreenCaptureKit | VideoToolbox | Keyboard, Mouse |
+| **Windows** | Windows Graphics Capture | NVENC, Quick Sync, AMF | Keyboard, Mouse, Gamepad, Pen |
+| **Linux** | KMS/DRM + DMA-BUF (Wayland/X11) | VAAPI, NVENC | Keyboard, Mouse, Gamepad, Pen |
+| **macOS** | ScreenCaptureKit | VideoToolbox | Keyboard, Mouse, Pen |
 
 ## Download
 
@@ -127,7 +154,7 @@ Get the latest version from [Releases](https://github.com/alluno-io/alluno/relea
 | Windows 10 (1809+) / Windows 11 | x86_64 | `.exe` (NSIS installer) |
 
 - Tested up to 4K 120FPS
-- [ViGEmBus](https://github.com/ViGEm/ViGEmBus/releases) required for gamepad support
+- Gamepads use Alluno's own controller driver: add the input drivers from **Features** in the app
 
 ### macOS
 
@@ -136,7 +163,7 @@ Get the latest version from [Releases](https://github.com/alluno-io/alluno/relea
 | macOS 12.3 (Monterey) or later | Apple Silicon (arm64) | `.dmg` (macos-arm) |
 | macOS 12.3 (Monterey) or later | Intel (x86_64) | `.dmg` (macos-intel) |
 
-- Screen Recording permission required on first launch
+- Screen Recording permission required on first launch, and Accessibility to take keyboard and mouse input
 
 ### Linux
 
@@ -159,6 +186,14 @@ Requires glibc ≥ 2.35. Pick the package for your distro:
 ## Questions
 
 For bugs, feature requests, or questions, open an [issue](https://github.com/alluno-io/alluno/issues) or ask in [Discord](https://discord.gg/uaNRed3UWM).
+
+## Credits
+
+The clips in [See It in Action](#see-it-in-action) are recordings of Alluno sessions. What plays in them:
+
+- [Blender](https://www.blender.org/).
+- [Charge](https://studio.blender.org/films/charge/), an open movie by Blender Studio, (CC) Blender Foundation, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Counter-Strike 2, Dota 2, Deadlock and Portal 2, by [Valve](https://www.valvesoftware.com/).
 
 ## FFmpeg License
 
