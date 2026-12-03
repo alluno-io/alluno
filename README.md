@@ -1,4 +1,4 @@
-![Alluno](.github/social-preview.png)
+![Alluno](.github/social-preview.jpg)
 
 <p align="center">
   Hardware-accelerated remote desktop built with Rust.
@@ -84,7 +84,7 @@ https://github.com/user-attachments/assets/543d22fd-0389-4c21-b46c-bf22030896c4
 
 
 ### Couch Gaming
-> Invite friends and enjoy trash talking on a couch competitive games.
+> Invite friends and enjoy games together from the couch.
 
 
 
@@ -112,9 +112,9 @@ https://github.com/user-attachments/assets/5adb55a1-615a-4cc9-b7cf-768178dfb2de
 
 | Platform | Capture | Hardware Encoding | Input |
 |----------|---------|-------------------|-------|
-| **Windows** | Windows Graphics Capture | NVENC, Quick Sync, AMF | Keyboard, Mouse, Gamepad |
-| **Linux** | KMS/DRM + DMA-BUF (Wayland/X11) | VAAPI, NVENC | Keyboard, Mouse, Gamepad |
-| **macOS** | ScreenCaptureKit | VideoToolbox | Keyboard, Mouse |
+| **Windows** | Windows Graphics Capture | NVENC, Quick Sync, AMF | Keyboard, Mouse, Gamepad, Pen |
+| **Linux** | KMS/DRM + DMA-BUF (Wayland/X11) | VAAPI, NVENC | Keyboard, Mouse, Gamepad, Pen |
+| **macOS** | ScreenCaptureKit | VideoToolbox | Keyboard, Mouse, Pen |
 
 ## Download
 
@@ -127,7 +127,7 @@ Get the latest version from [Releases](https://github.com/alluno-io/alluno/relea
 | Windows 10 (1809+) / Windows 11 | x86_64 | `.exe` (NSIS installer) |
 
 - Tested up to 4K 120FPS
-- [ViGEmBus](https://github.com/ViGEm/ViGEmBus/releases) required for gamepad support
+- Gamepads use Alluno's own controller driver: add the input drivers from **Features** in the app
 
 ### macOS
 
@@ -136,7 +136,7 @@ Get the latest version from [Releases](https://github.com/alluno-io/alluno/relea
 | macOS 12.3 (Monterey) or later | Apple Silicon (arm64) | `.dmg` (macos-arm) |
 | macOS 12.3 (Monterey) or later | Intel (x86_64) | `.dmg` (macos-intel) |
 
-- Screen Recording permission required on first launch
+- Screen Recording permission required on first launch, and Accessibility to take keyboard and mouse input
 
 ### Linux
 
@@ -159,6 +159,14 @@ Requires glibc ≥ 2.35. Pick the package for your distro:
 ## Questions
 
 For bugs, feature requests, or questions, open an [issue](https://github.com/alluno-io/alluno/issues) or ask in [Discord](https://discord.gg/uaNRed3UWM).
+
+## Credits
+
+The clips in [See It in Action](#see-it-in-action) are recordings of Alluno sessions. What plays in them:
+
+- [Blender](https://www.blender.org/).
+- [Charge](https://studio.blender.org/films/charge/), an open movie by Blender Studio, (CC) Blender Foundation, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Counter-Strike 2, Dota 2, Deadlock and Portal 2, by [Valve](https://www.valvesoftware.com/).
 
 ## FFmpeg License
 
